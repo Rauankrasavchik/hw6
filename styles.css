@@ -1,0 +1,15 @@
+#conteiner{
+    background-color: rgb(15, 17, 169);
+}
+#box{
+    width: 600px;
+    height: 200px;
+    background-color: rgb(255, 241, 38);
+}
+
+body{ 
+    font-family: Arial;
+}
+li.completed{ 
+    text-decoration: line-through; color: gray;
+}
